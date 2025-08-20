@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Restaurant</string>
+    <string name="pastel_de_choclo">Pastel de Choclo</string>
+    <string name="total_pastel_de_choclo">Total pastel de choclo</string>
+    <string name="total_cazuela">Total cazuela</string>
+    <string name="cazuela">Cazuela</string>
+</resources>
